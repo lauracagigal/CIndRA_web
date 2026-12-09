@@ -1,0 +1,32 @@
+{
+  "site_name": "guam_united_states_GQW00041406",
+  "ghcn_station_id": "GQW00041406",
+  "ghcn_station_name": "GU GUAM INTERNATIONAL AIRPORT GSN 91212",
+  "country": "Guam [United States]",
+  "data_source": "GHCN-Daily",
+  "period": {
+    "start": 1945,
+    "end": 2026
+  },
+  "wet_day_threshold_mm": 1.0,
+  "heavy_rainfall_threshold_mm": 30.15,
+  "heavy_rainfall_percentile": 95,
+  "wet_days_per_year_stats": {
+    "n": 81,
+    "mean": 189.50617283950618,
+    "min": 65.0,
+    "max": 242.0,
+    "std": 22.7311039419504
+  },
+  "heavy_days_per_year_stats": {
+    "n": 81,
+    "mean": 18.0,
+    "min": 4.0,
+    "max": 32.0,
+    "std": 5.667892024377317
+  },
+  "trend_wet_days_per_year": 0.412,
+  "trend_heavy_days_per_year": 0.075,
+  "p_value_wet_days": 7.158941549113708e-05,
+  "p_value_heavy_days": 0.004683828600976303
+}

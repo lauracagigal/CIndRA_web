@@ -1,0 +1,19 @@
+{
+  "country": "Northern Mariana Islands and Guam",
+  "station": "Apra Harbor",
+  "uhslc_id": 53,
+  "period_start": "1993-01-01",
+  "period_end": "2024-12-31",
+  "altimetry_cell_lat": 13.4375,
+  "altimetry_cell_lon": 144.6875,
+  "altimetry_trend_mm_yr": 4.052202259648888,
+  "tide_gauge_trend_mm_yr": 3.6631182660932113,
+  "tide_gauge_trend_se_mm_yr": 0.10254482373744968,
+  "altimetry_minus_tide_gauge_mm_yr": 0.3890839935556767,
+  "altimetry_change_cm": 12.965937798361821,
+  "tide_gauge_change_cm": 11.719972637252638,
+  "eez_mean_trend_mm_yr": 3.357844283577404,
+  "eez_mean_trend_se_mm_yr": 0.2582866450920109,
+  "oni_sensitivity_cm_per_degC": -7.447496270168688,
+  "oni_r": -0.6872851093579128
+}

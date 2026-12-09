@@ -1,0 +1,11 @@
+Tracker,Model,Projected (models),Translation 0.5°,Translation 1.13°,Translation 1.5°
+TRACK,CMCC-CM2-VHR4,-42.7,-6.1,-22.0,-28.0
+TRACK,CNRM-CM6-1-HR,-39.6,-9.4,-18.9,-26.4
+TRACK,EC-Earth3P-HR,-22.8,-6.5,-13.0,-19.6
+TRACK,HadGEM3-GC31-HM,-28.6,-6.6,-15.2,-19.9
+TempestExtremes,CNRM-CM6-1-HR,-50.0,-7.9,-26.3,-26.3
+TempestExtremes,EC-Earth3P-HR,-8.8,0.0,0.0,-5.0
+TempestExtremes,HadGEM3-GC31-HM,-24.6,-5.0,-10.3,-15.3
+TRACK,Multi-model mean,-33.4,-7.2,-17.3,-23.5
+TempestExtremes,Multi-model mean,-27.8,-4.3,-12.2,-15.6
+IBTrACS,Observed 1980–2010,,3.3,0.0,-3.3

@@ -1,0 +1,77 @@
+{
+  "site_name": "guam_united_states_GQW00041406",
+  "ghcn_station_id": "GQW00041406",
+  "ghcn_station_name": "GU GUAM INTERNATIONAL AIRPORT GSN 91212",
+  "country": "Guam [United States]",
+  "data_source": "GHCN-Daily",
+  "period": {
+    "start": 1945,
+    "end": 2026
+  },
+  "reference_period": {
+    "start": "1961",
+    "end": "1990"
+  },
+  "mean_ref_C": 27.51105014176632,
+  "trend_C_per_year": 0.013,
+  "trend_C_per_decade": 0.13,
+  "change_C_over_window": 1.066,
+  "top_10_warmest_years": [
+    {
+      "year": 2018,
+      "TMEAN_C": 28.523424657534246,
+      "anomaly_C": 1.0123745157679274
+    },
+    {
+      "year": 2016,
+      "TMEAN_C": 28.476502732240437,
+      "anomaly_C": 0.9654525904741185
+    },
+    {
+      "year": 1984,
+      "TMEAN_C": 28.336612021857924,
+      "anomaly_C": 0.8255618800916054
+    },
+    {
+      "year": 2013,
+      "TMEAN_C": 28.257808219178084,
+      "anomaly_C": 0.7467580774117657
+    },
+    {
+      "year": 2017,
+      "TMEAN_C": 28.213698630136985,
+      "anomaly_C": 0.7026484883706665
+    },
+    {
+      "year": 1971,
+      "TMEAN_C": 28.123502994011975,
+      "anomaly_C": 0.6124528522456565
+    },
+    {
+      "year": 1981,
+      "TMEAN_C": 28.11849315068493,
+      "anomaly_C": 0.6074430089186116
+    },
+    {
+      "year": 1988,
+      "TMEAN_C": 28.09672131147541,
+      "anomaly_C": 0.5856711697090908
+    },
+    {
+      "year": 2014,
+      "TMEAN_C": 28.076027397260273,
+      "anomaly_C": 0.5649772554939538
+    },
+    {
+      "year": 1983,
+      "TMEAN_C": 28.022465753424658,
+      "anomaly_C": 0.5114156116583395
+    }
+  ],
+  "enso": {
+    "slope_C_per_ONI": -0.05314534919738741,
+    "r": -0.07354252062430161,
+    "p_value": 0.5278057752865375,
+    "data_source": "NOAA ONI"
+  }
+}

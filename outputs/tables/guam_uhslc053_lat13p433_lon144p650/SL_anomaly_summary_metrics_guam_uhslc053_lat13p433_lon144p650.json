@@ -1,0 +1,13 @@
+{
+  "station": "Apra Harbor",
+  "uhslc_id": 53,
+  "period_start": "1993-01-01",
+  "period_end": "2024-12-31",
+  "removed_trend_mm_yr": 3.663118295763093,
+  "valid_storm_years": 27,
+  "highest_storm_year": 2008,
+  "highest_storm_year_anomaly_cm": 11.104905761858268,
+  "lowest_storm_year": 2015,
+  "lowest_storm_year_anomaly_cm": -17.357316574726966,
+  "monthly_anomaly_std_cm": 8.219552377623465
+}

@@ -1,0 +1,20 @@
+,Metric,Value,Year
+0,Daily Maximum Temperature (°C),35.6,
+1,Daily Minimum Temperature (°C),18.3,
+2, ,,
+3,Average number of hot days,20.109375,
+4,Change in Average Annual Number of Hot Days,0.032,
+5,Average Annual Number of Hot days: 1961-1971,22.0,
+6,Average Annual Number of Hot days: 2001-2011,6.363636363636363,
+7,Average Annual Number of Hot days: 2011-2021,24.454545454545453,
+8,Maximum number of hot days,108.0,1984.0
+9,Minimum number of hot days,1.0,1951.0
+10, ,,
+11,Average number of cold nights,28.329268292682926,
+12,Change in Average Annual Number of Cold Nights,-0.409,
+13,Average Annual Number of Cold Nights: 1961-1971,50.18181818181818,
+14,Average Annual Number of Cold Nights: 2001-2011,17.09090909090909,
+15,Average Annual Number of Cold Nights: 2011-2021,12.272727272727273,
+16,Maximum number of cold nights,103.0,1950.0
+17,Minimum number of cold nights,1.0,1975.0
+18, ,,

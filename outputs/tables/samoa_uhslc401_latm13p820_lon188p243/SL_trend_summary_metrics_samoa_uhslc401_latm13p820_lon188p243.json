@@ -1,0 +1,19 @@
+{
+  "country": "Samoa",
+  "station": "Apia",
+  "uhslc_id": 401,
+  "period_start": "1993-01-01",
+  "period_end": "2024-12-31",
+  "altimetry_cell_lat": -13.8125,
+  "altimetry_cell_lon": 188.1875,
+  "altimetry_trend_mm_yr": 4.101984549521258,
+  "tide_gauge_trend_mm_yr": 9.794878997728977,
+  "tide_gauge_trend_se_mm_yr": 0.0711031600623301,
+  "altimetry_minus_tide_gauge_mm_yr": -5.69289444820772,
+  "altimetry_change_cm": 13.125227496305255,
+  "tide_gauge_change_cm": 31.185392981407333,
+  "eez_mean_trend_mm_yr": 3.9119289024406405,
+  "eez_mean_trend_se_mm_yr": 0.3579791260526228,
+  "oni_sensitivity_cm_per_degC": -1.381704475922824,
+  "oni_r": -0.1631750152935514
+}

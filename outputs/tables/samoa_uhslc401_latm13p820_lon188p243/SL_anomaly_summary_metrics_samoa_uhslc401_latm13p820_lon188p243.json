@@ -1,0 +1,13 @@
+{
+  "station": "Apia",
+  "uhslc_id": 401,
+  "period_start": "1993-01-01",
+  "period_end": "2024-12-31",
+  "removed_trend_mm_yr": 9.794878923340793,
+  "valid_storm_years": 30,
+  "highest_storm_year": 1996,
+  "highest_storm_year_anomaly_cm": 8.186530789538606,
+  "lowest_storm_year": 1998,
+  "lowest_storm_year_anomaly_cm": -10.011238705287271,
+  "monthly_anomaly_std_cm": 6.508894871419048
+}

@@ -1,0 +1,10 @@
+Tracker,Model,Future 2020–2050 (TCs/yr),Present 1980–2010 (TCs/yr),Change (%)
+TRACK,CMCC-CM2-VHR4,1.52,2.65,-42.68
+TRACK,CNRM-CM6-1-HR,1.03,1.71,-39.62
+TRACK,EC-Earth3P-HR,0.38,0.49,-22.83
+TRACK,HadGEM3-GC31-HM,3.28,4.59,-28.57
+TempestExtremes,CNRM-CM6-1-HR,0.61,1.23,-50.0
+TempestExtremes,EC-Earth3P-HR,0.2,0.22,-8.75
+TempestExtremes,HadGEM3-GC31-HM,3.06,4.06,-24.6
+TRACK,Multi-model mean,1.55,2.36,-34.23
+TempestExtremes,Multi-model mean,1.29,1.84,-29.64

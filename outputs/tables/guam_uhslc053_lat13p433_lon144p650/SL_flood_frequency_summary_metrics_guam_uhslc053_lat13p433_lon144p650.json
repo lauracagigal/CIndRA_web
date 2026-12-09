@@ -1,0 +1,15 @@
+{
+  "station": "Apra Harbor",
+  "uhslc_id": 53,
+  "threshold_cm_above_mhhw": 30.0,
+  "mhhw_mm_station_datum": 1122.0,
+  "first_storm_year": 1982,
+  "last_storm_year": 2025,
+  "complete_storm_years": 41,
+  "mean_flood_days_per_year": 6.975609756097561,
+  "mean_flood_hours_per_year": 14.048780487804878,
+  "flood_days_trend_per_year": 0.5026026826047675,
+  "flood_days_trend_p": 0.0021788472630350684,
+  "flood_hours_trend_per_year": 1.110900688025575,
+  "flood_hours_trend_p": 0.005876617978469907
+}

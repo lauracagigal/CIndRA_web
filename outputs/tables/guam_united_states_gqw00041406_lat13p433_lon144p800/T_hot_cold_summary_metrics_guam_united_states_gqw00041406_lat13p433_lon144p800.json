@@ -1,0 +1,55 @@
+{
+  "site_name": "guam_united_states_GQW00041406",
+  "ghcn_station_id": "GQW00041406",
+  "ghcn_station_name": "GU GUAM INTERNATIONAL AIRPORT GSN 91212",
+  "country": "Guam [United States]",
+  "data_source": "GHCN-Daily",
+  "period": {
+    "start": 1945,
+    "end": 2026
+  },
+  "etccdi": {
+    "threshold_definition": "TX90p / TN10p (1961-1990 base period)",
+    "hot_days_per_year_stats": {
+      "n": 82,
+      "mean": 13.317073170731707,
+      "min": 0.0,
+      "max": 108.0,
+      "std": 19.95419325267124
+    },
+    "cold_nights_per_year_stats": {
+      "n": 82,
+      "mean": 18.841463414634145,
+      "min": 0.0,
+      "max": 85.0,
+      "std": 18.364263143261187
+    },
+    "slope_hot_days_per_year": -0.077,
+    "p_value_hot_days": 0.5770391615689074,
+    "slope_cold_nights_per_year": -0.44,
+    "p_value_cold_nights": 4.097651828405282e-05
+  },
+  "fixed_percentile": {
+    "threshold_definition": "TMAX > q90 and TMIN < q10 (1961-1991)",
+    "q90_TMAX_C": 32.2,
+    "q10_TMIN_C": 23.3,
+    "hot_days_per_year_stats": {
+      "n": 64,
+      "mean": 20.109375,
+      "min": 1.0,
+      "max": 108.0,
+      "std": 24.430736032613467
+    },
+    "cold_nights_per_year_stats": {
+      "n": 82,
+      "mean": 28.329268292682926,
+      "min": 1.0,
+      "max": 103.0,
+      "std": 23.183143555976333
+    },
+    "slope_hot_days_per_year": 0.032,
+    "p_value_hot_days": 0.8250742758128359,
+    "slope_cold_nights_per_year": -0.409,
+    "p_value_cold_nights": 8.505439699566199e-05
+  }
+}

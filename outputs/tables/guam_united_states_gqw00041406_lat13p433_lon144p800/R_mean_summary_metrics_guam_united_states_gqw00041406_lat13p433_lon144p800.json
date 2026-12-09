@@ -1,0 +1,74 @@
+{
+  "site_name": "guam_united_states_GQW00041406",
+  "ghcn_station_id": "GQW00041406",
+  "ghcn_station_name": "GU GUAM INTERNATIONAL AIRPORT GSN 91212",
+  "country": "Guam [United States]",
+  "data_source": "GHCN-Daily",
+  "period": {
+    "start": 1945,
+    "end": 2026
+  },
+  "reference_period": {
+    "start": "1961",
+    "end": "1990"
+  },
+  "mean_ref_mm": 2310.335673977041,
+  "accumulated_trend_mm_per_year": 7.513,
+  "accumulated_trend_mm_per_decade": 75.13,
+  "accumulated_change_mm_over_window": 608.553,
+  "daily_trend": [
+    0.023
+  ],
+  "top_10_wettest_years": [
+    {
+      "year": 1976,
+      "PRCP_mm": 3605.3224043715845,
+      "anomaly_mm": 1294.9867303945434
+    },
+    {
+      "year": 2026,
+      "PRCP_mm": 3577.361386138614,
+      "anomaly_mm": 1267.0257121615728
+    },
+    {
+      "year": 2023,
+      "PRCP_mm": 3557.4,
+      "anomaly_mm": 1247.064326022959
+    },
+    {
+      "year": 2002,
+      "PRCP_mm": 3533.1,
+      "anomaly_mm": 1222.7643260229588
+    },
+    {
+      "year": 2004,
+      "PRCP_mm": 3531.424863387978,
+      "anomaly_mm": 1221.0891894109368
+    },
+    {
+      "year": 1997,
+      "PRCP_mm": 3347.0999999999995,
+      "anomaly_mm": 1036.7643260229584
+    },
+    {
+      "year": 2014,
+      "PRCP_mm": 3010.8999999999996,
+      "anomaly_mm": 700.5643260229585
+    },
+    {
+      "year": 1996,
+      "PRCP_mm": 2971.7581967213114,
+      "anomaly_mm": 661.4225227442703
+    },
+    {
+      "year": 1963,
+      "PRCP_mm": 2958.3,
+      "anomaly_mm": 647.9643260229591
+    },
+    {
+      "year": 2015,
+      "PRCP_mm": 2941.2,
+      "anomaly_mm": 630.8643260229587
+    }
+  ]
+}

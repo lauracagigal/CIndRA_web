@@ -1,0 +1,15 @@
+{
+  "station": "Apia",
+  "uhslc_id": 401,
+  "threshold_cm_above_mhhw": 30.0,
+  "mhhw_mm_station_datum": 1306.0,
+  "first_storm_year": 2001,
+  "last_storm_year": 2025,
+  "complete_storm_years": 24,
+  "mean_flood_days_per_year": 14.5,
+  "mean_flood_hours_per_year": 28.291666666666668,
+  "flood_days_trend_per_year": 1.7197094430992734,
+  "flood_days_trend_p": 1.7061413243618316e-06,
+  "flood_hours_trend_per_year": 3.429443099273608,
+  "flood_hours_trend_p": 5.591248585275115e-05
+}
