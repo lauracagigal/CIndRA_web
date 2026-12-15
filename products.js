@@ -19,6 +19,15 @@
 // Every product and table opens a "Product record" (CMPLV source of record): its written content is in records.js
 // and its automatic part (run dates, file inventory, code version) in inventory.js (build_inventory_js.py).
 
+// Ocean regions of the regional projections (functions/ocean_regions.py), also used in the historical
+// regional biochemistry and SST notebooks: [name, file-name tag].
+const OCEAN_REGIONS = [
+  ['North Pacific Subtropical Gyre', 'north_pacific_subtropical_gyre'],
+  ['Equatorial Upwelling', 'equatorial_upwelling'],
+  ['Western Equatorial Pacific', 'western_equatorial_pacific'],
+  ['South Pacific Subtropical Gyre', 'south_pacific_subtropical_gyre'],
+];
+
 window.CINDRA = {
   book: 'https://lauracagigal.github.io/CIndRA/',
   roots: {
@@ -585,10 +594,14 @@ window.CINDRA = {
               caption: 'Linear SST trend over the Pacific with EEZ boundaries.' },
             { kind: 'map', mx: false, title: 'DJF 5-year anomalies', path: '{FIG}/F20_SST_DJF_5year_anomalies.png',
               caption: 'Boreal-winter (DJF) SST anomalies by five-year period.' },
+            ...OCEAN_REGIONS.map(([region, slug]) => ({ kind: 'interactive', title: `SST time series – ${region}`,
+              path: `{FIG}/SST_regional_timeseries_${slug}.html`,
+              caption: `Area-weighted annual SST (ocean cells) and linear trend in the ${region} box.` })),
           ],
           tables: [
             { title: 'Summary table', path: '{TAB}/regional_pacific/SST_regional_summary_table_pacific.csv' },
             { title: 'EEZ summary', path: '{TAB}/regional_pacific/SST_regional_EEZ_summary_pacific.csv' },
+            { title: 'Ocean-region trends', path: '{TAB}/regional_pacific/SST_regional_ocean_regions_trend_pacific.csv' },
           ],
         },
         {
@@ -702,12 +715,16 @@ function bioRegional(code, name, nb, v, label) {
         caption: `Seasonal anomalies of ${label} relative to the annual mean.` },
       { kind: 'interactive', title: 'Regional time series', path: `{FIG}/regional_${v}_timeseries.html`,
         caption: `Area-weighted regional ${label} time series.` },
+      ...OCEAN_REGIONS.map(([region, slug]) => ({ kind: 'interactive', title: `Time series – ${region}`,
+        path: `{FIG}/regional_${v}_timeseries_${slug}.html`,
+        caption: `Area-weighted annual ${label} and linear trend in the ${region} box.` })),
       { kind: 'map', mx: false, title: 'ENSO anomalies', path: `{FIG}/regional_${v}_enso_anomalies.png`, enso: true,
         caption: `${label[0].toUpperCase() + label.slice(1)} anomalies under La Niña, Neutral and El Niño conditions.` },
     ],
     tables: [
       { title: 'Summary table', path: `{TAB}/regional_pacific/regional_${v}_summary_table_pacific.csv` },
       { title: 'EEZ summary', path: `{TAB}/regional_pacific/regional_${v}_EEZ_summary_pacific.csv` },
+      { title: 'Ocean-region trends', path: `{TAB}/regional_pacific/regional_${v}_ocean_regions_trend_pacific.csv` },
     ],
   };
 }

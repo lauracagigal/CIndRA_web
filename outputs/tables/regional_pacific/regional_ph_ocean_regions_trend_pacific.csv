@@ -1,0 +1,5 @@
+Region,Period,Mean (pH units),Trend (pH units/decade),p-value,Significant (p < 0.05)
+North Pacific Subtropical Gyre,1993–2025,8.055633,-0.018017958192264334,5.052090471474378e-29,Yes
+Equatorial Upwelling,1993–2025,7.989552,-0.01330672897757056,3.9892394661482535e-10,Yes
+Western Equatorial Pacific,1993–2025,8.044496,-0.014513224203956319,4.5492421346399995e-15,Yes
+South Pacific Subtropical Gyre,1993–2025,8.068929,-0.017782095919318376,1.2033566923999951e-25,Yes
