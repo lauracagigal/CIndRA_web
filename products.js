@@ -597,6 +597,8 @@ window.CINDRA = {
             ...OCEAN_REGIONS.map(([region, slug]) => ({ kind: 'interactive', title: `SST time series – ${region}`,
               path: `{FIG}/SST_regional_timeseries_${slug}.html`,
               caption: `Area-weighted annual SST (ocean cells) and linear trend in the ${region} box.` })),
+            { kind: 'interactive', title: 'SST time series – ocean regions compared', path: '{FIG}/SST_regional_timeseries_ocean_regions.html',
+              caption: 'Annual SST and linear trends of the four ocean regions on the same axes; click a region in the legend to show or hide it.' },
           ],
           tables: [
             { title: 'Summary table', path: '{TAB}/regional_pacific/SST_regional_summary_table_pacific.csv' },
@@ -718,6 +720,8 @@ function bioRegional(code, name, nb, v, label) {
       ...OCEAN_REGIONS.map(([region, slug]) => ({ kind: 'interactive', title: `Time series – ${region}`,
         path: `{FIG}/regional_${v}_timeseries_${slug}.html`,
         caption: `Area-weighted annual ${label} and linear trend in the ${region} box.` })),
+      { kind: 'interactive', title: 'Time series – ocean regions compared', path: `{FIG}/regional_${v}_timeseries_ocean_regions.html`,
+        caption: `Annual ${label} and linear trends of the four ocean regions on the same axes; click a region in the legend to show or hide it.` },
       { kind: 'map', mx: false, title: 'ENSO anomalies', path: `{FIG}/regional_${v}_enso_anomalies.png`, enso: true,
         caption: `${label[0].toUpperCase() + label.slice(1)} anomalies under La Niña, Neutral and El Niño conditions.` },
     ],
