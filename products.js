@@ -642,8 +642,17 @@ window.CINDRA = {
         bioRegional('R6.3', 'Phytoplankton size (MD50)', 'c_phytoplankton', 'MD50', 'median phytoplankton size (MD50)'),
         bioRegional('R6.4', 'Phytoplankton biomass', 'c2_phytoplankton', 'phyc', 'phytoplankton biomass'),
         bioRegional('R6.5', 'Dissolved oxygen (O₂)', 'd_dissolved_o2', 'o2', 'dissolved oxygen'),
-        { code: 'R6.6', name: 'Aragonite saturation state', notebook: 'notebooks/projections/Regional/biochemistry/b_aragonite', products: [] },
-        { code: 'R6.7', name: 'Sea surface salinity', notebook: 'notebooks/projections/Regional/biochemistry/c_salinity', products: [] },
+        (() => {
+          const r = bioRegional('R6.6', 'Aragonite saturation state', 'e_aragonite', 'omega_ar', 'aragonite saturation state');
+          r.products.splice(2, 0, { kind: 'map', mx: false, title: 'Reconstruction uncertainty', path: '{FIG}/regional_omega_ar_uncertainty.png',
+            caption: 'Mean uncertainty (1σ) of the reconstructed aragonite saturation state; largest where CO₂ observations are sparse.' });
+          return r;
+        })(),
+        (() => {
+          const r = bioRegional('R6.7', 'Sea surface salinity', 'f_salinity', 'so', 'sea surface salinity');
+          r.tables.push({ title: 'Ocean-region trends, full period vs Argo period (2005–)', path: '{TAB}/regional_pacific/regional_so_ocean_regions_trend_argo_pacific.csv' });
+          return r;
+        })(),
       ],
     },
   ],
