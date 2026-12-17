@@ -367,8 +367,25 @@ window.CINDRA = {
         bioNational('N6.2', 'Chlorophyll concentration', 'b_chlorophyll', 'F15_chlorophyll', 'chlorophyll-a'),
         bioNational('N6.3', 'Estimated phytoplankton size', 'c_phytoplankton', 'F16_phytoplankton', 'phytoplankton size'),
         bioNational('N6.4', 'Subsurface oxygen (O₂)', 'd_dissolved_o2', 'F17_O2', 'dissolved oxygen'),
-        { code: 'N6.5', name: 'Aragonite saturation state', notebook: 'notebooks/projections/National/biochemistry/b_aragonite', products: [] },
-        { code: 'N6.6', name: 'Sea surface salinity', notebook: 'notebooks/projections/National/biochemistry/c_salinity', products: [] },
+        (() => {
+          const n = bioNational('N6.5', 'Aragonite saturation state', 'e_aragonite', 'F21_aragonite', 'aragonite saturation state (Ωar)');
+          n.products.find(p => p.title === 'ENSO composites').caption = 'Anomaly of aragonite saturation state under La Niña, Neutral and El Niño conditions relative to the 1985–2024 mean.';
+          n.products.splice(2, 0, { kind: 'map', mx: false, title: 'Reconstruction uncertainty', path: '{FIG}/{natfig}F21_aragonite_uncertainty_map.png',
+            sites: ['palau', 'marshall', 'samoa', 'guam'],
+            caption: 'Mean uncertainty (1σ) of the reconstructed aragonite saturation state; few CO₂ observations exist in national EEZs, so values are mostly inferred.' });
+          n.products.splice(4, 0, { kind: 'plot', mx: false, title: 'Seasonal cycle', path: '{FIG}/{natfig}F21_aragonite_seasonal_cycle.png',
+            sites: ['palau', 'marshall', 'samoa', 'guam'], caption: 'Mean monthly aragonite saturation state averaged over the EEZ.' });
+          return n;
+        })(),
+        (() => {
+          const n = bioNational('N6.6', 'Sea surface salinity', 'f_salinity', 'F22_salinity', 'sea surface salinity');
+          n.products.find(p => p.title === 'ENSO composites').caption = 'Anomaly of sea surface salinity under La Niña, Neutral and El Niño conditions relative to the 1993–2025 mean.';
+          n.products.splice(3, 0, { kind: 'plot', mx: false, title: 'Seasonal cycle', path: '{FIG}/{natfig}F22_salinity_seasonal_cycle.png',
+            sites: ['palau', 'marshall', 'samoa', 'guam'], caption: 'Mean monthly sea surface salinity averaged over the EEZ.' });
+          n.tables.push({ title: 'Trends: full period vs Argo period (2005 onwards)', path: '{FIG}/{natfig}F22_salinity_trend_periods.csv',
+            sites: ['palau', 'marshall', 'samoa', 'guam'] });
+          return n;
+        })(),
       ],
     },
   ],
